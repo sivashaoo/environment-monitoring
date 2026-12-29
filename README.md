@@ -6,6 +6,20 @@ An ESP32 reads temperature and humidity from a DHT22 and counts motion events fr
 
 ![ESP32 connections for the DHT22, PIR sensor, LED, active buzzer module and mute button](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | Classic ESP32 DevKit | Controller |
+| 1 | DHT22 | Temperature and humidity |
+| 1 | PIR module (5 V supply, 3.3 V output) | Motion sensing |
+| 1 | LED | Alert |
+| 1 | 330 Ω resistor | LED current limit |
+| 1 | 10 kΩ resistor (if not on DHT22 breakout) | DHT22 data pull-up |
+| 1 each, optional | 3.3 V active-HIGH buzzer module with driver; normally-open pushbutton; 10 kΩ resistor | Audio alert, mute and buzzer pull-down |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Build and run
 
 1. Use a classic ESP32 DevKit, DHT22, PIR sensor with 3.3 V logic, LED and 330 Ω resistor. For sound and mute control, add a 3.3 V active buzzer module with an onboard driver and a normally open pushbutton. See the [wiring guide](hardware/connections.md) for the two 10 kΩ resistors and power connections.
